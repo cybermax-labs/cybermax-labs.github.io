@@ -4,34 +4,15 @@ permalink: /
 ---
 
 <div class="page-shell">
-  <div class="hero-plane" aria-hidden="true">
+  <div class="hero-plane" aria-hidden="true" data-parallax-plane>
     <div class="hero-plane__wash"></div>
     <div class="hero-plane__grid"></div>
-    <div class="hero-plane__glow"></div>
+    <div class="hero-plane__glow" data-parallax-glow></div>
+    <div class="hero-plane__orb hero-plane__orb--one" data-parallax-orb aria-hidden="true"></div>
+    <div class="hero-plane__orb hero-plane__orb--two" data-parallax-orb aria-hidden="true"></div>
   </div>
 
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-nav" id="top">
-    <div class="site-nav__inner">
-      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Cybermax Labs home">
-        <span class="brand__mark" aria-hidden="true"></span>
-        <span class="brand__name">Cybermax Labs</span>
-      </a>
-
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
-
-      <ul class="nav-links" id="primary-nav">
-        <li><a href="#focus">Focus</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="{{ '/about/' | relative_url }}">About</a></li>
-        <li><a class="nav-cta" href="https://www.linkedin.com/in/om-prakash-r" rel="noopener noreferrer" target="_blank">Connect</a></li>
-      </ul>
-    </div>
-  </header>
+  {% include portfolio-nav.html active="home" %}
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-brand">
@@ -46,11 +27,29 @@ permalink: /
           AI systems, and the emerging agentic attack surface.
         </p>
         <div class="hero__actions reveal is-visible">
-          <a class="btn btn--primary" href="https://www.linkedin.com/in/om-prakash-r" rel="noopener noreferrer" target="_blank">
-            Connect on LinkedIn
-          </a>
-          <a class="btn btn--ghost" href="#focus">Explore the practice</a>
+          <a class="btn btn--primary" href="{{ '/writing/' | relative_url }}">Read the writing</a>
+          <a class="btn btn--ghost" href="#writing">Latest briefs</a>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="writing" aria-labelledby="writing-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">Writing</p>
+            <h2 class="section-title reveal" id="writing-title">Latest from the lab</h2>
+            <p class="section-lead reveal">
+              Research briefs published here first — strategy, exploitation notes, and operating models
+              that hold up in production.
+            </p>
+          </div>
+          <a class="section-link reveal" href="{{ '/writing/' | relative_url }}">
+            All writing <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        {% include writing-feed.html limit=3 featured=true %}
       </div>
     </section>
 
@@ -146,33 +145,6 @@ permalink: /
       </div>
     </section>
 
-    <section class="section" id="research" aria-labelledby="research-title">
-      <div class="wrap">
-        <div class="research-band reveal">
-          <p class="eyebrow">Research</p>
-          <h2 class="section-title" id="research-title">What gets published here</h2>
-          <p class="section-lead">
-            Technical research, industry analysis, and practical frameworks for teams navigating
-            AI-native infrastructure.
-          </p>
-          <ul class="research-topics">
-            <li>
-              <strong>LLM &amp; agent security</strong>
-              <span>MCP exploitation, adversarial red teaming, agentic attack vectors.</span>
-            </li>
-            <li>
-              <strong>Governance that ships</strong>
-              <span>Gateway architecture, posture gaps, vendor evaluation frameworks.</span>
-            </li>
-            <li>
-              <strong>Field notes</strong>
-              <span>Case studies from building AI security programs in production.</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
     <section class="section" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact">
         <div>
@@ -187,16 +159,11 @@ permalink: /
           <a class="contact-link" href="https://www.linkedin.com/in/om-prakash-r" rel="noopener noreferrer" target="_blank">LinkedIn</a>
           <a class="contact-link" href="https://github.com/Omprakash97" rel="noopener noreferrer" target="_blank">GitHub</a>
           <a class="contact-link" href="mailto:r.omprakash1997@gmail.com">Email</a>
-          <a class="contact-link" href="{{ '/about/' | relative_url }}">About</a>
+          <a class="contact-link" href="{{ '/writing/' | relative_url }}">Writing</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <span>© {{ 'now' | date: '%Y' }} {{ site.social.name }}. Cybermax Labs.</span>
-      <a href="#top">Back to top</a>
-    </div>
-  </footer>
+  {% include portfolio-footer.html %}
 </div>

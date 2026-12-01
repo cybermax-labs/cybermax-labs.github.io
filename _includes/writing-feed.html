@@ -1,0 +1,38 @@
+{% assign feed_limit = include.limit | default: 6 %}
+{% assign posts = site.posts | where_exp: "post", "post.hidden != true" %}
+
+{% if posts.size > 0 %}
+  <div class="post-feed{% if include.featured %} post-feed--featured{% endif %}">
+    {% for post in posts limit: feed_limit %}
+      <a class="post-card reveal" href="{{ post.url | relative_url }}">
+        <div class="post-card__meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+          {% if post.categories.size > 0 %}
+            <span>{{ post.categories | first }}</span>
+          {% elsif post.tags.size > 0 %}
+            <span>{{ post.tags | first }}</span>
+          {% endif %}
+        </div>
+        <h3 class="post-card__title">{{ post.title }}</h3>
+        <p class="post-card__excerpt">
+          {% if post.description %}
+            {{ post.description | strip_html | truncate: 140 }}
+          {% else %}
+            {{ post.excerpt | strip_html | truncate: 140 }}
+          {% endif %}
+        </p>
+        <span class="post-card__cta">Read brief <span aria-hidden="true">→</span></span>
+      </a>
+    {% endfor %}
+  </div>
+{% else %}
+  <div class="writing-empty reveal">
+    <div class="writing-empty__pulse" aria-hidden="true"></div>
+    <p class="writing-empty__eyebrow">Publishing starts today</p>
+    <h3 class="writing-empty__title">Research briefs land here first</h3>
+    <p class="writing-empty__copy">
+      Technical notes on cloud, AI, and agentic systems security — written from production,
+      not theory. The feed is wired and ready for the first post.
+    </p>
+  </div>
+{% endif %}

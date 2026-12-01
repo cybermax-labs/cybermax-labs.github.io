@@ -3,11 +3,12 @@
 
 @import 'main';
 
-/* ---- Cybermax Labs — Chirpy overrides (About / future posts) ---- */
+/* ---- Cybermax Labs — Chirpy post/reading experience ---- */
 
 :root {
   --cml-accent: #0d9488;
   --cml-accent-dark: #0f766e;
+  --cml-ink: #0b1324;
 }
 
 html[data-mode="dark"] {
@@ -24,23 +25,43 @@ html:not([data-mode="dark"]) {
   letter-spacing: -0.02em;
 }
 
+.sidebar .site-title a {
+  background: linear-gradient(120deg, var(--cml-ink), var(--cml-accent-dark));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .post-content h2,
 .post-content h3 {
   font-weight: 700;
   letter-spacing: -0.01em;
 }
 
-/* Soften Chirpy cards without loud hover motion */
 .card,
 .post-preview {
-  border-radius: 12px !important;
+  border-radius: 14px !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.post-preview:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(11, 19, 36, 0.1);
 }
 
 .post-tag {
   border-radius: 999px !important;
 }
 
-/* Portfolio return affordance on inner pages */
-.sidebar .site-title::after {
-  content: none;
+#back-to-top {
+  border-radius: 999px !important;
+}
+
+/* Keep reading pages feeling like Cybermax Labs */
+.sidebar {
+  border-right-color: rgba(11, 19, 36, 0.08) !important;
+}
+
+a:hover {
+  color: var(--cml-accent-dark);
 }

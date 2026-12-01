@@ -1,0 +1,28 @@
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav" id="top">
+  <div class="site-nav__inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Cybermax Labs home">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name">Cybermax Labs</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="primary-nav">
+      <li>
+        <a href="{{ '/writing/' | relative_url }}"{% if include.active == 'writing' %} aria-current="page"{% endif %}>Writing</a>
+      </li>
+      <li><a href="{{ '/' | relative_url }}#focus">Focus</a></li>
+      <li><a href="{{ '/' | relative_url }}#experience">Experience</a></li>
+      <li>
+        <a href="{{ '/about/' | relative_url }}"{% if include.active == 'about' %} aria-current="page"{% endif %}>About</a>
+      </li>
+      <li>
+        <a class="nav-cta" href="https://www.linkedin.com/in/om-prakash-r" rel="noopener noreferrer" target="_blank">Connect</a>
+      </li>
+    </ul>
+  </div>
+</header>

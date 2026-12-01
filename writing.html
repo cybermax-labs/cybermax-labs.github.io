@@ -1,0 +1,37 @@
+---
+layout: portfolio
+title: Writing
+permalink: /writing/
+description: >-
+  Research briefs and field notes from Cybermax Labs — cloud, AI, and agentic systems security
+  by Omprakash Ramesh.
+---
+
+<div class="page-shell page-shell--inner">
+  <div class="hero-plane hero-plane--compact" aria-hidden="true">
+    <div class="hero-plane__wash"></div>
+    <div class="hero-plane__grid"></div>
+    <div class="hero-plane__glow"></div>
+  </div>
+
+  {% include portfolio-nav.html active="writing" %}
+
+  <main id="main">
+    <header class="page-hero wrap">
+      <p class="eyebrow reveal is-visible">Writing</p>
+      <h1 class="page-hero__title reveal is-visible">Research briefs</h1>
+      <p class="page-hero__lead reveal is-visible">
+        Field notes on securing cloud infrastructure, AI systems, and the agentic attack surface —
+        grounded in production work.
+      </p>
+    </header>
+
+    <section class="section section--tight">
+      <div class="wrap">
+        {% include writing-feed.html limit=50 %}
+      </div>
+    </section>
+  </main>
+
+  {% include portfolio-footer.html %}
+</div>

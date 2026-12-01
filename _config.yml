@@ -72,7 +72,7 @@ actions:
     static_url: false
 
 comments:
-  provider: giscus
+  provider: # enable giscus later once repo_id / category_id are set
   disqus:
     shortname:
   utterances:
@@ -126,7 +126,7 @@ defaults:
       type: posts
     values:
       layout: post
-      comments: true
+      comments: false
       toc: true
       permalink: /posts/:title/
   - scope:

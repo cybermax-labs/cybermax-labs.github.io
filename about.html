@@ -1,0 +1,100 @@
+---
+layout: portfolio
+title: About
+permalink: /about/
+description: >-
+  Omprakash Ramesh is a Lead Security Engineer and the founder of Cybermax Labs —
+  research and advisory on cloud, AI, and agentic systems security.
+---
+
+<div class="page-shell page-shell--inner">
+  <div class="hero-plane hero-plane--compact" aria-hidden="true">
+    <div class="hero-plane__wash"></div>
+    <div class="hero-plane__grid"></div>
+    <div class="hero-plane__glow"></div>
+  </div>
+
+  {% include portfolio-nav.html active="about" %}
+
+  <main id="main">
+    <header class="page-hero wrap">
+      <p class="eyebrow reveal is-visible">About</p>
+      <h1 class="page-hero__title reveal is-visible">Omprakash Ramesh</h1>
+      <p class="page-hero__lead reveal is-visible">
+        Lead Security Engineer. Founder of Cybermax Labs.
+        Building and securing cloud, AI, and agentic systems in production.
+      </p>
+    </header>
+
+    <section class="section section--tight">
+      <div class="wrap about-layout">
+        <div class="about-prose">
+          <p class="reveal is-visible">
+            <strong>Cybermax Labs</strong> is the research and advisory practice of
+            <strong>{{ site.social.name }}</strong>, a Lead Security Engineer with 6+ years
+            securing cloud infrastructure and AI systems at scale across Freshworks, Grab, and Chargebee.
+          </p>
+          <p class="reveal">
+            This space covers two things that increasingly can’t be separated: how organizations
+            secure their cloud and AI infrastructure, and how attackers are already breaking it.
+          </p>
+
+          <h2 class="reveal">What you’ll find here</h2>
+          <ul class="about-list">
+            <li class="reveal">
+              <strong>Strategic guidance</strong> for security leaders navigating AI adoption —
+              gateway architecture, posture gaps, vendor evaluation frameworks, and governance
+              models that hold up under real production load.
+            </li>
+            <li class="reveal">
+              <strong>Technical research</strong> on AI/LLM and agentic systems security —
+              MCP exploitation, adversarial red teaming, and attack vectors most teams haven’t modeled yet.
+            </li>
+            <li class="reveal">
+              <strong>Case studies</strong> grounded in building and operating AI security programs
+              at enterprise scale, not theoretical frameworks.
+            </li>
+          </ul>
+
+          <h2 class="reveal">Background</h2>
+          <p class="reveal">
+            Omprakash currently leads Cloud &amp; AI Security at Chargebee, where he architects
+            agentic SecOps automation, centralized AI gateways, and MCP governance across hundreds
+            of production endpoints. Previously at Grab, he founded an internal AI threat research
+            function and built a cryptographic MCP certification standard securing 200+ production
+            AI deployments.
+          </p>
+          <p class="reveal">
+            His offensive research into AI coding assistant security has been disclosed to vendors
+            including Cursor, and is presented at industry security conferences.
+          </p>
+        </div>
+
+        <aside class="about-aside reveal">
+          <div class="about-card">
+            <p class="about-card__label">Currently</p>
+            <p class="about-card__value">Lead, Cloud &amp; AI Security</p>
+            <p class="about-card__meta">Chargebee</p>
+          </div>
+          <div class="about-card">
+            <p class="about-card__label">Focus</p>
+            <ul class="about-card__list">
+              <li>AI gateways &amp; MCP governance</li>
+              <li>Agentic SecOps</li>
+              <li>LLM threat research</li>
+            </ul>
+          </div>
+          <div class="about-card about-card--cta">
+            <p class="about-card__label">Get in touch</p>
+            <div class="about-card__actions">
+              <a class="btn btn--primary" href="https://www.linkedin.com/in/om-prakash-r" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+              <a class="btn btn--ghost" href="mailto:r.omprakash1997@gmail.com">Email</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  {% include portfolio-footer.html %}
+</div>
