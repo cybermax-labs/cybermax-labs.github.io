@@ -3,9 +3,11 @@ layout: portfolio
 title: About
 permalink: /about/
 description: >-
-  Omprakash Ramesh is a Lead Security Engineer and the founder of Cybermax Labs —
-  research and advisory on cloud, AI, and agentic systems security.
+  Omprakash Ramesh is a Lead Security Engineer and founder of Cybermax Labs —
+  fractional security leadership and research for AI-native startups.
 ---
+
+{% assign fit_mail = 'mailto:r.omprakash1997@gmail.com?subject=Fit%20call%20%E2%80%94%20Cybermax%20Labs' %}
 
 <div class="page-shell page-shell--inner">
   <div class="hero-plane hero-plane--compact" aria-hidden="true">
@@ -22,7 +24,7 @@ description: >-
       <h1 class="page-hero__title reveal is-visible">Omprakash Ramesh</h1>
       <p class="page-hero__lead reveal is-visible">
         Lead Security Engineer. Founder of Cybermax Labs.
-        Building and securing cloud, AI, and agentic systems in production.
+        Fractional security lead for AI-native startups — cloud, AI, and agentic systems.
       </p>
     </header>
 
@@ -30,65 +32,63 @@ description: >-
       <div class="wrap about-layout">
         <div class="about-prose">
           <p class="reveal is-visible">
-            <strong>Cybermax Labs</strong> is the research and advisory practice of
-            <strong>{{ site.social.name }}</strong>, a Lead Security Engineer with 6+ years
-            securing cloud infrastructure and AI systems at scale across Freshworks, Grab, and Chargebee.
+            I help startups get through enterprise security reviews — and build the cloud and AI
+            security foundations behind them — before security becomes a lost deal.
           </p>
           <p class="reveal">
-            This space covers two things that increasingly can’t be separated: how organizations
-            secure their cloud and AI infrastructure, and how attackers are already breaking it.
+            <strong>Cybermax Labs</strong> is the research and advisory practice behind that work:
+            public writing on cloud, AI, and agentic attack surfaces, plus fixed-scope consulting
+            for Seed → Series&nbsp;B teams.
           </p>
 
-          <h2 class="reveal">What you’ll find here</h2>
+          <h2 class="reveal">Operator background</h2>
+          <p class="reveal">
+            7+ years driving security strategy and engineering at Freshworks, Grab, and Chargebee.
+            I specialize in cloud infrastructure security and enterprise AI/LLM governance —
+            combining defensive engineering with offensive research on adversarial LLM red teaming,
+            MCP exploit analysis, and agentic attack vectors.
+          </p>
+          <p class="reveal">
+            At Chargebee I lead Cloud &amp; AI Security: agentic SecOps automation, centralized AI
+            gateways, and MCP governance. At Grab I founded an internal AI threat research function
+            and designed a cryptographic MCP certification standard securing 200+ production AI
+            deployments. At Freshworks I built multi-account cloud guardrails and CSPM automation
+            across 150+ AWS accounts.
+          </p>
+
+          <h2 class="reveal">Education</h2>
           <ul class="about-list">
             <li class="reveal">
-              <strong>Strategic guidance</strong> for security leaders navigating AI adoption —
-              gateway architecture, posture gaps, vendor evaluation frameworks, and governance
-              models that hold up under real production load.
+              <strong>MS, Cyber Forensics and Information Security</strong> — University of Madras
             </li>
             <li class="reveal">
-              <strong>Technical research</strong> on AI/LLM and agentic systems security —
-              MCP exploitation, adversarial red teaming, and attack vectors most teams haven’t modeled yet.
+              <strong>BE, Computer Science Engineering</strong> — SSN College of Engineering
             </li>
             <li class="reveal">
-              <strong>Case studies</strong> grounded in building and operating AI security programs
-              at enterprise scale, not theoretical frameworks.
+              <strong>Certifications</strong> — HashiCorp Terraform Associate · ICSI Network Security Specialist
             </li>
           </ul>
-
-          <h2 class="reveal">Background</h2>
-          <p class="reveal">
-            Omprakash currently leads Cloud &amp; AI Security at Chargebee, where he architects
-            agentic SecOps automation, centralized AI gateways, and MCP governance across hundreds
-            of production endpoints. Previously at Grab, he founded an internal AI threat research
-            function and built a cryptographic MCP certification standard securing 200+ production
-            AI deployments.
-          </p>
-          <p class="reveal">
-            His offensive research into AI coding assistant security has been disclosed to vendors
-            including Cursor, and is presented at industry security conferences.
-          </p>
         </div>
 
         <aside class="about-aside reveal">
           <div class="about-card">
             <p class="about-card__label">Currently</p>
             <p class="about-card__value">Lead, Cloud &amp; AI Security</p>
-            <p class="about-card__meta">Chargebee</p>
+            <p class="about-card__meta">Chargebee · Cybermax Labs advisory</p>
           </div>
           <div class="about-card">
-            <p class="about-card__label">Focus</p>
+            <p class="about-card__label">Best fit</p>
             <ul class="about-card__list">
-              <li>AI gateways &amp; MCP governance</li>
-              <li>Agentic SecOps</li>
-              <li>LLM threat research</li>
+              <li>AI-native / B2B SaaS</li>
+              <li>Seed → Series B</li>
+              <li>Enterprise deal pressure</li>
             </ul>
           </div>
           <div class="about-card about-card--cta">
-            <p class="about-card__label">Get in touch</p>
+            <p class="about-card__label">Next step</p>
             <div class="about-card__actions">
-              <a class="btn btn--primary" href="https://www.linkedin.com/in/om-prakash-r" rel="noopener noreferrer" target="_blank">LinkedIn</a>
-              <a class="btn btn--ghost" href="mailto:r.omprakash1997@gmail.com">Email</a>
+              <a class="btn btn--primary" href="{{ fit_mail }}">Fit call</a>
+              <a class="btn btn--ghost" href="{{ '/services/' | relative_url }}">Services</a>
             </div>
           </div>
         </aside>
