@@ -1,0 +1,59 @@
+<svg viewBox="0 0 900 460" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe Print','Comic Sans MS',cursive">
+  <defs>
+    <filter id="sketch" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="4"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="460" fill="#faf8f3"/>
+
+  <text x="450" y="38" text-anchor="middle" fill="#333" font-size="20" filter="url(#sketch)">what most people assume vs. how it actually works</text>
+
+  <!-- MYTH side -->
+  <text x="190" y="72" text-anchor="middle" fill="#8a3b3b" font-size="17" filter="url(#sketch)">the myth: two gateways, chained</text>
+
+  <g filter="url(#sketch)" stroke="#444" stroke-width="2" fill="none">
+    <rect x="60" y="100" width="110" height="55" rx="6"/>
+    <rect x="230" y="100" width="110" height="55" rx="6"/>
+    <rect x="130" y="210" width="130" height="55" rx="6"/>
+  </g>
+  <text x="115" y="132" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">client</text>
+  <text x="285" y="126" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">ai gateway</text>
+  <text x="285" y="144" text-anchor="middle" font-size="11" fill="#666" filter="url(#sketch)">(routing, cost)</text>
+  <text x="195" y="240" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">ai security gateway</text>
+  <text x="195" y="256" text-anchor="middle" font-size="11" fill="#666" filter="url(#sketch)">(separate hop)</text>
+
+  <g filter="url(#sketch)" stroke="#8a3b3b" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M170,127 L228,127"/>
+    <path d="M285,155 L285,185 L260,210"/>
+  </g>
+  <text x="440" y="235" text-anchor="middle" font-size="26" fill="#8a3b3b" filter="url(#sketch)">+ latency</text>
+  <text x="440" y="258" text-anchor="middle" font-size="13" fill="#8a3b3b" filter="url(#sketch)">+ another box to run &amp; patch</text>
+
+  <!-- divider -->
+  <line x1="450" y1="60" x2="450" y2="300" stroke="#999" stroke-width="1.5" stroke-dasharray="6,6" filter="url(#sketch)"/>
+
+  <!-- REALITY side -->
+  <text x="690" y="72" text-anchor="middle" fill="#2e6b4f" font-size="17" filter="url(#sketch)">the reality: one gateway, inline hook</text>
+
+  <g filter="url(#sketch)" stroke="#444" stroke-width="2" fill="none">
+    <rect x="520" y="130" width="110" height="55" rx="6"/>
+    <rect x="700" y="130" width="160" height="90" rx="6"/>
+  </g>
+  <text x="575" y="162" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">client</text>
+  <text x="780" y="160" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">ai gateway</text>
+  <text x="780" y="178" text-anchor="middle" font-size="11" fill="#666" filter="url(#sketch)">pre/post-call hook</text>
+  <text x="780" y="196" text-anchor="middle" font-size="11" fill="#2e6b4f" filter="url(#sketch)">↳ calls security engine</text>
+
+  <g filter="url(#sketch)" stroke="#2e6b4f" stroke-width="2" fill="none">
+    <path d="M630,157 L698,167"/>
+    <path d="M780,220 Q780,260 700,260"/>
+    <path d="M700,260 Q630,260 630,185"/>
+  </g>
+  <text x="700" y="290" text-anchor="middle" font-size="13" fill="#2e6b4f" filter="url(#sketch)">verdict: allow / block / redact</text>
+  <text x="700" y="330" text-anchor="middle" font-size="13" fill="#2e6b4f" filter="url(#sketch)">— same hop, one round trip —</text>
+
+  <text x="450" y="400" text-anchor="middle" fill="#555" font-size="14" filter="url(#sketch)">the security engine is a plug-in behind the gateway's hook,</text>
+  <text x="450" y="424" text-anchor="middle" fill="#555" font-size="14" filter="url(#sketch)">not a second gateway the traffic has to pass through separately.</text>
+</svg>

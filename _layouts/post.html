@@ -1,0 +1,76 @@
+---
+layout: portfolio
+---
+
+{% assign fit_mail = 'mailto:r.omprakash1997@gmail.com?subject=Fit%20call%20%E2%80%94%20Cybermax%20Labs' %}
+
+<div class="page-shell page-shell--inner">
+  <div class="hero-plane hero-plane--compact" aria-hidden="true">
+    <div class="hero-plane__wash"></div>
+    <div class="hero-plane__grid"></div>
+    <div class="hero-plane__glow"></div>
+  </div>
+
+  {% include portfolio-nav.html active="writing" %}
+
+  <main id="main">
+    <article class="post wrap">
+      <header class="post-hero">
+        <p class="eyebrow reveal is-visible">
+          <a href="{{ '/writing/' | relative_url }}">Writing</a>
+          {% if page.categories.size > 0 %}
+            <span aria-hidden="true">·</span>
+            <span>{{ page.categories | first }}</span>
+          {% endif %}
+        </p>
+        <h1 class="post-hero__title reveal is-visible">{{ page.title }}</h1>
+        {% if page.description %}
+          <p class="post-hero__lead reveal is-visible">{{ page.description }}</p>
+        {% endif %}
+        <div class="post-hero__meta reveal is-visible">
+          <span>{{ page.author | default: site.social.name }}</span>
+          <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time>
+          {% if page.tags.size > 0 %}
+            <span class="post-hero__tags">
+              {% for tag in page.tags limit: 4 %}
+                <span>{{ tag }}</span>
+              {% endfor %}
+            </span>
+          {% endif %}
+        </div>
+      </header>
+
+      <div class="post-body reveal is-visible">
+        {{ content }}
+      </div>
+
+      <footer class="post-footer reveal">
+        <div class="post-footer__nav">
+          <a href="{{ '/writing/' | relative_url }}">← All writing</a>
+          {% if page.previous %}
+            <a href="{{ page.previous.url | relative_url }}">Previous: {{ page.previous.title | truncate: 42 }}</a>
+          {% endif %}
+          {% if page.next %}
+            <a href="{{ page.next.url | relative_url }}">Next: {{ page.next.title | truncate: 42 }}</a>
+          {% endif %}
+        </div>
+
+        <div class="contact-band">
+          <div>
+            <p class="eyebrow">Working through this in your stack?</p>
+            <h2 class="section-title">A 30-minute fit call</h2>
+            <p class="section-lead">
+              Bring your AI architecture or gateway diagram. You’ll leave with three concrete fixes.
+            </p>
+          </div>
+          <div class="contact-band__actions">
+            <a class="btn btn--primary" href="{{ fit_mail }}">Email to book</a>
+            <a class="btn btn--ghost" href="{{ '/services/' | relative_url }}">Services</a>
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  {% include portfolio-footer.html %}
+</div>
