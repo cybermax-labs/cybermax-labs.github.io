@@ -1,4 +1,202 @@
 ---
-layout: home
-# Index page
+layout: portfolio
+permalink: /
 ---
+
+<div class="page-shell">
+  <div class="hero-plane" aria-hidden="true">
+    <div class="hero-plane__wash"></div>
+    <div class="hero-plane__grid"></div>
+    <div class="hero-plane__glow"></div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-nav" id="top">
+    <div class="site-nav__inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Cybermax Labs home">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">Cybermax Labs</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="primary-nav">
+        <li><a href="#focus">Focus</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+        <li><a class="nav-cta" href="https://www.linkedin.com/in/om-prakash-r" rel="noopener noreferrer" target="_blank">Connect</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-brand">
+      <div class="hero__content wrap">
+        <p class="hero__brand reveal is-visible" id="hero-brand">
+          <span>Cybermax</span>
+          <span>Labs</span>
+        </p>
+        <h1 class="hero__headline reveal is-visible">{{ site.tagline }}</h1>
+        <p class="hero__support reveal is-visible">
+          Independent research and advisory by {{ site.social.name }}. Securing cloud infrastructure,
+          AI systems, and the emerging agentic attack surface.
+        </p>
+        <div class="hero__actions reveal is-visible">
+          <a class="btn btn--primary" href="https://www.linkedin.com/in/om-prakash-r" rel="noopener noreferrer" target="_blank">
+            Connect on LinkedIn
+          </a>
+          <a class="btn btn--ghost" href="#focus">Explore the practice</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="focus" aria-labelledby="focus-title">
+      <div class="wrap">
+        <p class="eyebrow reveal">Practice</p>
+        <h2 class="section-title reveal" id="focus-title">Where strategy meets the attack surface</h2>
+        <p class="section-lead reveal">
+          Guidance for security leaders who need AI adoption to hold up under real production load —
+          not slideware frameworks.
+        </p>
+
+        <ol class="focus-list">
+          <li class="reveal">
+            <span class="focus-list__index">01</span>
+            <div>
+              <h3>Cloud &amp; AI security programs</h3>
+              <p>
+                Architecture, posture, and operating models for securing cloud infrastructure and AI systems
+                at enterprise scale — grounded in production deployments.
+              </p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="focus-list__index">02</span>
+            <div>
+              <h3>Agentic systems risk</h3>
+              <p>
+                Mapping how autonomous agents, tool use, and MCP-style integrations expand the attack surface —
+                and what governance actually constrains it.
+              </p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="focus-list__index">03</span>
+            <div>
+              <h3>Research-led advisory</h3>
+              <p>
+                Vendor evaluation, gateway design, and adversarial research translated into decisions
+                security and engineering leaders can ship.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <p class="eyebrow reveal">Background</p>
+        <h2 class="section-title reveal" id="experience-title">Built in production, not theory</h2>
+        <p class="section-lead reveal">
+          Six-plus years securing cloud and AI systems across high-growth platforms.
+        </p>
+
+        <div class="experience">
+          <article class="reveal">
+            <div class="experience__meta">
+              <strong>Chargebee</strong>
+              <span>Lead, Cloud &amp; AI Security</span>
+            </div>
+            <h3>Agentic SecOps &amp; AI gateways</h3>
+            <p>
+              Architecting agentic SecOps automation, centralized AI gateways, and MCP governance across
+              hundreds of production endpoints.
+            </p>
+          </article>
+
+          <article class="reveal">
+            <div class="experience__meta">
+              <strong>Grab</strong>
+              <span>AI threat research</span>
+            </div>
+            <h3>Threat research &amp; MCP certification</h3>
+            <p>
+              Founded an internal AI threat research function and built a cryptographic MCP certification
+              standard securing 200+ production AI deployments.
+            </p>
+          </article>
+
+          <article class="reveal">
+            <div class="experience__meta">
+              <strong>Freshworks</strong>
+              <span>Cloud security</span>
+            </div>
+            <h3>Cloud infrastructure security at scale</h3>
+            <p>
+              Hands-on security engineering across cloud platforms — the foundation for later AI and
+              agentic systems work.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+        <div class="research-band reveal">
+          <p class="eyebrow">Research</p>
+          <h2 class="section-title" id="research-title">What gets published here</h2>
+          <p class="section-lead">
+            Technical research, industry analysis, and practical frameworks for teams navigating
+            AI-native infrastructure.
+          </p>
+          <ul class="research-topics">
+            <li>
+              <strong>LLM &amp; agent security</strong>
+              <span>MCP exploitation, adversarial red teaming, agentic attack vectors.</span>
+            </li>
+            <li>
+              <strong>Governance that ships</strong>
+              <span>Gateway architecture, posture gaps, vendor evaluation frameworks.</span>
+            </li>
+            <li>
+              <strong>Field notes</strong>
+              <span>Case studies from building AI security programs in production.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact">
+        <div>
+          <p class="eyebrow reveal">Contact</p>
+          <h2 class="section-title reveal" id="contact-title">Advisory, speaking, collaboration</h2>
+          <p class="section-lead reveal">
+            For research collaboration, speaking inquiries, or advisory engagements —
+            reach out directly.
+          </p>
+        </div>
+        <div class="contact__links reveal">
+          <a class="contact-link" href="https://www.linkedin.com/in/om-prakash-r" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+          <a class="contact-link" href="https://github.com/Omprakash97" rel="noopener noreferrer" target="_blank">GitHub</a>
+          <a class="contact-link" href="mailto:r.omprakash1997@gmail.com">Email</a>
+          <a class="contact-link" href="{{ '/about/' | relative_url }}">About</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <span>© {{ 'now' | date: '%Y' }} {{ site.social.name }}. Cybermax Labs.</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</div>

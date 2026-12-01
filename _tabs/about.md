@@ -1,6 +1,6 @@
 ---
-icon: fas fa-info-circle
-order: 4
+icon: fas fa-user
+order: 1
 ---
 
 **Cybermax Labs** is the research and advisory practice of **Omprakash Ramesh**, a Lead Security Engineer with 6+ years securing cloud infrastructure and AI systems at scale across Freshworks, Grab, and Chargebee.
@@ -21,4 +21,4 @@ His offensive research into AI coding assistant security has been disclosed to v
 
 ### Get in touch
 
-For advisory engagements, speaking inquiries, or research collaboration — reach out on [LinkedIn](https://www.linkedin.com/in/om-prakash-r).
+For advisory engagements, speaking inquiries, or research collaboration — reach out on [LinkedIn](https://www.linkedin.com/in/om-prakash-r) or [email](mailto:r.omprakash1997@gmail.com).
