@@ -1,6 +1,6 @@
 # Cybermax Labs
 
-Independent security research and advisory practice focused on cloud infrastructure security, AI/LLM governance, and the emerging agentic systems attack surface.
+Independent research and advisory on cloud, AI and agentic systems security — by Omprakash Ramesh, Cybermax Labs.
 
 ## What this is
 
@@ -17,6 +17,15 @@ Written by [Omprakash Ramesh](https://linkedin.com/in/om-prakash-r), a security 
 ## Read the blog
 
 👉 [cybermax-labs.github.io](https://cybermax-labs.github.io)
+
+## Local development
+
+```bash
+bundle install
+bundle exec jekyll serve
+```
+
+Site will be available at `http://127.0.0.1:4000`.
 
 ## Contact
 
