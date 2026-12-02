@@ -1,0 +1,37 @@
+---
+layout: portfolio
+title: Page not found
+permalink: /404.html
+description: The page you’re looking for doesn’t exist on Cybermax Labs.
+---
+
+{% assign fit_mail = 'mailto:r.omprakash1997@gmail.com?subject=Fit%20call%20%E2%80%94%20Cybermax%20Labs' %}
+
+<div class="page-shell page-shell--inner">
+  <div class="hero-plane hero-plane--compact" aria-hidden="true">
+    <div class="hero-plane__wash"></div>
+    <div class="hero-plane__grid"></div>
+    <div class="hero-plane__glow"></div>
+  </div>
+
+  {% include portfolio-nav.html active="" %}
+
+  <main id="main">
+    <section class="error-page wrap">
+      <p class="eyebrow reveal is-visible">404</p>
+      <h1 class="error-page__title reveal is-visible">This page isn’t here</h1>
+      <p class="error-page__lead reveal is-visible">
+        The link may be outdated, or the URL might be mistyped. Head back to the lab —
+        or jump into writing and services.
+      </p>
+      <div class="error-page__actions reveal is-visible">
+        <a class="btn btn--primary" href="{{ '/' | relative_url }}">Back home</a>
+        <a class="btn btn--ghost" href="{{ '/writing/' | relative_url }}">Writing</a>
+        <a class="btn btn--ghost" href="{{ '/services/' | relative_url }}">Services</a>
+        <a class="btn btn--ghost" href="{{ fit_mail }}">Fit call</a>
+      </div>
+    </section>
+  </main>
+
+  {% include portfolio-footer.html %}
+</div>

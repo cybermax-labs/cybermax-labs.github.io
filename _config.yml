@@ -168,11 +168,8 @@ exclude:
   - "*.config.js"
   - "package*.json"
 
+# Portfolio writing uses site.posts directly; disable Chirpy archive pages
+# (they link to /categories/ and /tags/ tabs we no longer ship).
 jekyll-archives:
-  enabled: [categories, tags]
-  layouts:
-    category: category
-    tag: tag
-  permalinks:
-    tag: /tags/:name/
-    category: /categories/:name/
+  enabled: []
+
