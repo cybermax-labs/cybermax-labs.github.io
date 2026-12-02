@@ -13,16 +13,13 @@
 
     <ul class="nav-links" id="primary-nav">
       <li>
-        <a href="{{ '/services/' | relative_url }}"{% if include.active == 'services' %} aria-current="page"{% endif %}>Services</a>
-      </li>
-      <li>
         <a href="{{ '/writing/' | relative_url }}"{% if include.active == 'writing' %} aria-current="page"{% endif %}>Writing</a>
       </li>
       <li>
         <a href="{{ '/about/' | relative_url }}"{% if include.active == 'about' %} aria-current="page"{% endif %}>About</a>
       </li>
       <li>
-        <a class="nav-cta" href="mailto:r.omprakash1997@gmail.com?subject=Fit%20call%20%E2%80%94%20Cybermax%20Labs">Book a fit call</a>
+        <a class="nav-cta" href="{{ '/writing/' | relative_url }}">All writing</a>
       </li>
     </ul>
   </div>

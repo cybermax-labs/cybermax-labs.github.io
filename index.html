@@ -3,8 +3,6 @@ layout: portfolio
 permalink: /
 ---
 
-{% assign fit_mail = 'mailto:r.omprakash1997@gmail.com?subject=Fit%20call%20%E2%80%94%20Cybermax%20Labs' %}
-
 <div class="page-shell">
   <div class="hero-plane" aria-hidden="true" data-parallax-plane>
     <div class="hero-plane__wash"></div>
@@ -23,17 +21,17 @@ permalink: /
           <span>Cybermax</span>
           <span>Labs</span>
         </p>
-        <p class="hero__kicker reveal is-visible">Fractional security lead for AI-native startups</p>
+        <p class="hero__kicker reveal is-visible">Cloud, AI &amp; agentic systems security research</p>
         <h1 class="hero__headline reveal is-visible">
-          Get through the enterprise security review — before it costs you a deal.
+          Field notes from securing AI-native infrastructure in production.
         </h1>
         <p class="hero__support reveal is-visible">
-          I help Seed → Series&nbsp;B teams clear customer security blockers and build the cloud,
-          AI, and agentic foundations behind them. Research published here. Advisory delivered under Cybermax Labs.
+          Research and writing by {{ site.social.name }} — cloud security, AI gateways, MCP governance,
+          and the agentic attack surface. Built from work at Freshworks, Grab, and Chargebee.
         </p>
         <div class="hero__actions reveal is-visible">
-          <a class="btn btn--primary" href="{{ fit_mail }}">Book a 30-min fit call</a>
-          <a class="btn btn--ghost" href="#services">See how we engage</a>
+          <a class="btn btn--primary" href="#writing">Latest briefs</a>
+          <a class="btn btn--ghost" href="{{ '/writing/' | relative_url }}">All writing</a>
         </div>
         <dl class="hero-stats reveal is-visible">
           <div>
@@ -41,100 +39,43 @@ permalink: /
             <dd>Freshworks · Grab · Chargebee</dd>
           </div>
           <div>
-            <dt>Seed → Series B</dt>
-            <dd>Where security becomes a deal blocker</dd>
+            <dt>Cloud + AI</dt>
+            <dd>Security at production scale</dd>
           </div>
           <div>
-            <dt>Fixed scope</dt>
-            <dd>Clear deliverable and price upfront</dd>
+            <dt>Public research</dt>
+            <dd>Briefs published here first</dd>
           </div>
         </dl>
       </div>
     </section>
 
-    <section class="section" id="audience" aria-labelledby="audience-title">
-      <div class="wrap">
-        <p class="eyebrow reveal">Who this is for</p>
-        <h2 class="section-title reveal" id="audience-title">Does this sound like your week?</h2>
-        <p class="section-lead reveal">
-          You’re shipping product fast. Enterprise buyers, investors, or legal just made security the critical path.
-        </p>
-
-        <ul class="pain-list">
-          <li class="reveal">An enterprise prospect sent a 200-line security questionnaire — and nobody owns the answers.</li>
-          <li class="reveal">Legal asked for SOC&nbsp;2 and you don’t have a plan, policies, or an evidence trail.</li>
-          <li class="reveal">A customer asked what your AI does with their data — and the honest answer was thin.</li>
-          <li class="reveal">Engineering shipped MCP-connected tools and nobody has threat-modelled them.</li>
-          <li class="reveal">You need security ownership without hiring a full-time CISO yet.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section--tight" id="services" aria-labelledby="services-title">
+    <section class="section" id="writing" aria-labelledby="writing-title">
       <div class="wrap">
         <div class="section-head">
           <div>
-            <p class="eyebrow reveal">Services</p>
-            <h2 class="section-title reveal" id="services-title">Three ways to engage</h2>
+            <p class="eyebrow reveal">Writing</p>
+            <h2 class="section-title reveal" id="writing-title">Latest from the lab</h2>
             <p class="section-lead reveal">
-              Fixed scope, fixed price, no surprises. Start with a sprint — or retain fractional ownership.
+              Technical briefs on cloud, AI, and agentic systems security — written from production programs,
+              not theory.
             </p>
           </div>
-          <a class="section-link reveal" href="{{ '/services/' | relative_url }}">
-            Full service detail <span aria-hidden="true">→</span>
+          <a class="section-link reveal" href="{{ '/writing/' | relative_url }}">
+            All writing <span aria-hidden="true">→</span>
           </a>
         </div>
 
-        <div class="service-grid">
-          <article class="service-card reveal">
-            <p class="service-card__index">01</p>
-            <h3>Enterprise Readiness Sprint</h3>
-            <p class="service-card__meta">2–3 weeks · from ₹1.5L / $2.5k</p>
-            <p>
-              Gap assessment against SOC&nbsp;2 / ISO&nbsp;27001 and your real customer questionnaires.
-              Policy pack, evidence checklist, 90-day roadmap, and written answers to the top 50
-              enterprise security questions.
-            </p>
-            <p class="service-card__outcome">
-              <strong>Outcome:</strong> a plan your buyer’s security team accepts — and a date for SOC&nbsp;2 Type&nbsp;I.
-            </p>
-          </article>
-
-          <article class="service-card reveal">
-            <p class="service-card__index">02</p>
-            <h3>AI &amp; Agentic Security Review</h3>
-            <p class="service-card__meta">2 weeks · from ₹1.2L / $2k</p>
-            <p>
-              Model and tool inventory, data flows, AI gateway design, and threat modeling for prompt
-              injection, tool poisoning, and excessive agency — grounded in MCP exploit research.
-            </p>
-            <p class="service-card__outcome">
-              <strong>Outcome:</strong> a review your enterprise buyer’s AI governance committee can sign off.
-            </p>
-          </article>
-
-          <article class="service-card reveal">
-            <p class="service-card__index">03</p>
-            <h3>Fractional Security Lead</h3>
-            <p class="service-card__meta">Monthly retainer · from ₹60k / $1.5k</p>
-            <p>
-              Security ownership without a full-time hire: roadmap, questionnaires, vendor reviews,
-              incident response on call, India compliance readiness, and SOC&nbsp;2 / ISO program run end-to-end.
-            </p>
-            <p class="service-card__outcome">
-              <strong>Outcome:</strong> a named security owner your board and customers can trust.
-            </p>
-          </article>
-        </div>
+        {% include writing-feed.html limit=3 featured=true %}
       </div>
     </section>
 
-    <section class="section" id="proof" aria-labelledby="proof-title">
+    <section class="section section--tight" id="proof" aria-labelledby="proof-title">
       <div class="wrap">
-        <p class="eyebrow reveal">Selected work</p>
+        <p class="eyebrow reveal">Background</p>
         <h2 class="section-title reveal" id="proof-title">Built in production, not slideware</h2>
         <p class="section-lead reveal">
-          Outcomes from leading cloud and AI security at high-growth SaaS — the same muscle applied to advisory work.
+          The research here is grounded in leading cloud and AI security at high-growth SaaS.
         </p>
 
         <div class="proof-grid">
@@ -171,40 +112,20 @@ permalink: /
       </div>
     </section>
 
-    <section class="section section--tight" id="writing" aria-labelledby="writing-title">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow reveal">Writing</p>
-            <h2 class="section-title reveal" id="writing-title">How I think, in public</h2>
-            <p class="section-lead reveal">
-              Research briefs on cloud, AI, and agentic systems security — so clients and peers can
-              evaluate the work before the fit call.
-            </p>
-          </div>
-          <a class="section-link reveal" href="{{ '/writing/' | relative_url }}">
-            All writing <span aria-hidden="true">→</span>
-          </a>
-        </div>
-
-        {% include writing-feed.html limit=3 featured=true %}
-      </div>
-    </section>
-
     <section class="section" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact-band reveal">
         <div>
-          <p class="eyebrow">Next step</p>
-          <h2 class="section-title" id="contact-title">A 30-minute fit call</h2>
+          <p class="eyebrow">Follow along</p>
+          <h2 class="section-title" id="contact-title">More from Cybermax Labs</h2>
           <p class="section-lead">
-            Bring your hardest customer questionnaire or your AI architecture diagram.
-            You leave with three concrete fixes — whether or not we work together.
+            New research briefs land here first. Connect on LinkedIn if you want to follow the work
+            or compare notes.
           </p>
         </div>
         <div class="contact-band__actions">
-          <a class="btn btn--primary" href="{{ fit_mail }}">Email to book</a>
+          <a class="btn btn--primary" href="{{ '/writing/' | relative_url }}">All writing</a>
           <a class="btn btn--ghost" href="https://www.linkedin.com/in/om-prakash-r" rel="noopener noreferrer" target="_blank">LinkedIn</a>
-          <a class="btn btn--ghost" href="{{ '/services/' | relative_url }}">Services</a>
+          <a class="btn btn--ghost" href="{{ '/about/' | relative_url }}">About</a>
         </div>
       </div>
     </section>
