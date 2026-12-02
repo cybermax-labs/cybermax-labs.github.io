@@ -11,13 +11,15 @@ tags: [ai-security, cloud]
 
 ## Opening
 
-Replace this draft with your first brief. When ready to publish:
+Replace this draft with your brief. When ready to publish:
 
 1. Move this file into `_posts/`
-2. Rename it to `YYYY-MM-DD-your-slug.md`
-3. Push to `main`
+2. Rename it to `YYYY-MM-DD-your-slug.md` (date can be today)
+3. `git add _posts/ && git commit && git push origin main`
 
-Chirpy will render it at `/posts/your-slug/`, and it will appear automatically on the homepage Writing section and `/writing/`.
+GitHub Actions rebuilds the site on every push to `main`. The post appears at
+`/posts/your-slug/`, on `/writing/`, and in the homepage Writing section —
+no extra steps.
 
 ## Notes
 

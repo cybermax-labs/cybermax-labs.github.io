@@ -4,6 +4,10 @@ lang: en
 
 timezone: Asia/Kolkata
 
+# Publish any file in _posts/ on build/push, even if its date is later today.
+# Without this, a morning CI run skips afternoon-dated posts.
+future: true
+
 title: Cybermax Labs
 
 tagline: Fractional security lead for AI-native startups
