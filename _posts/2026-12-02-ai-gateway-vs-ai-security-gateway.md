@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI Gateway vs. AI Security Gateway: what is what!"
+title: "AI Gateway vs AI Security Gateway: what is what!"
 description: >-
   Two layers, two different jobs, often confused for one another.
   Here's what each one actually owns, and how they bind together end to end.
