@@ -1,4 +1,4 @@
-<svg viewBox="0 0 900 460" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe Print','Comic Sans MS',cursive">
+<svg viewBox="0 0 900 480" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe Print','Comic Sans MS',cursive">
   <defs>
     <filter id="sketch" x="-20%" y="-20%" width="140%" height="140%">
       <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="7" result="noise"/>
@@ -6,54 +6,77 @@
     </filter>
   </defs>
 
-  <rect width="900" height="460" fill="#faf8f3"/>
+  <rect width="900" height="480" fill="#faf8f3"/>
 
-  <text x="450" y="38" text-anchor="middle" fill="#333" font-size="20" filter="url(#sketch)">what most people assume vs. how it actually works</text>
+  <text x="450" y="36" text-anchor="middle" fill="#333" font-size="20" filter="url(#sketch)">what most people assume vs. how it actually works</text>
 
   <!-- MYTH side -->
-  <text x="190" y="72" text-anchor="middle" fill="#8a3b3b" font-size="17" filter="url(#sketch)">the myth: two gateways, chained</text>
+  <text x="190" y="68" text-anchor="middle" fill="#8a3b3b" font-size="17" filter="url(#sketch)">the myth: two gateways, separate hops</text>
 
   <g filter="url(#sketch)" stroke="#444" stroke-width="2" fill="none">
-    <rect x="60" y="100" width="110" height="55" rx="6"/>
-    <rect x="230" y="100" width="110" height="55" rx="6"/>
-    <rect x="130" y="210" width="130" height="55" rx="6"/>
+    <rect x="55" y="95" width="110" height="55" rx="6"/>
+    <rect x="225" y="95" width="120" height="55" rx="6"/>
+    <rect x="140" y="205" width="150" height="55" rx="6"/>
+    <rect x="140" y="300" width="150" height="55" rx="6"/>
   </g>
-  <text x="115" y="132" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">client</text>
-  <text x="285" y="126" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">ai gateway</text>
-  <text x="285" y="144" text-anchor="middle" font-size="11" fill="#666" filter="url(#sketch)">(routing, cost)</text>
-  <text x="195" y="240" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">ai security gateway</text>
-  <text x="195" y="256" text-anchor="middle" font-size="11" fill="#666" filter="url(#sketch)">(separate hop)</text>
+  <text x="110" y="127" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">client</text>
+  <text x="285" y="121" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">ai gateway</text>
+  <text x="285" y="139" text-anchor="middle" font-size="11" fill="#666" filter="url(#sketch)">(routing, cost)</text>
+  <text x="215" y="236" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">ai security gateway</text>
+  <text x="215" y="253" text-anchor="middle" font-size="11" fill="#666" filter="url(#sketch)">(a separate network hop)</text>
+  <text x="215" y="332" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">model provider</text>
 
-  <g filter="url(#sketch)" stroke="#8a3b3b" stroke-width="2" fill="none" marker-end="url(#arrow)">
-    <path d="M170,127 L228,127"/>
-    <path d="M285,155 L285,185 L260,210"/>
+  <g filter="url(#sketch)" stroke="#8a3b3b" stroke-width="2" fill="none">
+    <path d="M165,122 L223,122"/>
+    <path d="M285,150 L285,180 L250,205"/>
+    <path d="M215,260 L215,300"/>
   </g>
-  <text x="440" y="235" text-anchor="middle" font-size="26" fill="#8a3b3b" filter="url(#sketch)">+ latency</text>
-  <text x="440" y="258" text-anchor="middle" font-size="13" fill="#8a3b3b" filter="url(#sketch)">+ another box to run &amp; patch</text>
+  <text x="440" y="190" text-anchor="middle" font-size="22" fill="#8a3b3b" filter="url(#sketch)">+ latency</text>
+  <text x="440" y="213" text-anchor="middle" font-size="13" fill="#8a3b3b" filter="url(#sketch)">every hop the request</text>
+  <text x="440" y="231" text-anchor="middle" font-size="13" fill="#8a3b3b" filter="url(#sketch)">has to physically travel</text>
+  <text x="440" y="265" text-anchor="middle" font-size="13" fill="#8a3b3b" filter="url(#sketch)">+ another service to</text>
+  <text x="440" y="283" text-anchor="middle" font-size="13" fill="#8a3b3b" filter="url(#sketch)">run, patch, and keep up</text>
 
   <!-- divider -->
-  <line x1="450" y1="60" x2="450" y2="300" stroke="#999" stroke-width="1.5" stroke-dasharray="6,6" filter="url(#sketch)"/>
+  <line x1="450" y1="55" x2="450" y2="390" stroke="#999" stroke-width="1.5" stroke-dasharray="6,6" filter="url(#sketch)"/>
 
   <!-- REALITY side -->
-  <text x="690" y="72" text-anchor="middle" fill="#2e6b4f" font-size="17" filter="url(#sketch)">the reality: one gateway, inline hook</text>
+  <text x="690" y="68" text-anchor="middle" fill="#2e6b4f" font-size="17" filter="url(#sketch)">the reality: one hop, a plug-in inside it</text>
 
   <g filter="url(#sketch)" stroke="#444" stroke-width="2" fill="none">
-    <rect x="520" y="130" width="110" height="55" rx="6"/>
-    <rect x="700" y="130" width="160" height="90" rx="6"/>
+    <rect x="520" y="110" width="110" height="55" rx="6"/>
+    <rect x="520" y="300" width="110" height="55" rx="6"/>
   </g>
-  <text x="575" y="162" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">client</text>
-  <text x="780" y="160" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">ai gateway</text>
-  <text x="780" y="178" text-anchor="middle" font-size="11" fill="#666" filter="url(#sketch)">pre/post-call hook</text>
-  <text x="780" y="196" text-anchor="middle" font-size="11" fill="#2e6b4f" filter="url(#sketch)">↳ calls security engine</text>
+  <text x="575" y="142" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">client</text>
+  <text x="575" y="332" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">model provider</text>
+
+  <!-- the "same hop" boundary -->
+  <rect x="680" y="100" width="190" height="230" rx="10" stroke="#2e6b4f" stroke-width="2" stroke-dasharray="7,5" fill="#eef6f1" filter="url(#sketch)"/>
+  <text x="775" y="122" text-anchor="middle" font-size="11" fill="#2e6b4f" filter="url(#sketch)">— one process, one hop —</text>
+
+  <g filter="url(#sketch)" stroke="#444" stroke-width="2" fill="#fff">
+    <rect x="700" y="140" width="150" height="55" rx="6"/>
+    <rect x="700" y="235" width="150" height="55" rx="6"/>
+  </g>
+  <text x="775" y="162" text-anchor="middle" font-size="13" fill="#333" filter="url(#sketch)">ai gateway</text>
+  <text x="775" y="180" text-anchor="middle" font-size="11" fill="#666" filter="url(#sketch)">pre/post-call hook</text>
+  <text x="775" y="257" text-anchor="middle" font-size="13" fill="#2e6b4f" filter="url(#sketch)">security engine</text>
+  <text x="775" y="275" text-anchor="middle" font-size="11" fill="#666" filter="url(#sketch)">(plugged into the hook)</text>
 
   <g filter="url(#sketch)" stroke="#2e6b4f" stroke-width="2" fill="none">
-    <path d="M630,157 L698,167"/>
-    <path d="M780,220 Q780,260 700,260"/>
-    <path d="M700,260 Q630,260 630,185"/>
+    <path d="M775,195 L775,233"/>
+    <path d="M800,233 Q830,215 800,197"/>
   </g>
-  <text x="700" y="290" text-anchor="middle" font-size="13" fill="#2e6b4f" filter="url(#sketch)">verdict: allow / block / redact</text>
-  <text x="700" y="330" text-anchor="middle" font-size="13" fill="#2e6b4f" filter="url(#sketch)">— same hop, one round trip —</text>
+  <text x="865" y="218" text-anchor="middle" font-size="11" fill="#2e6b4f" filter="url(#sketch)">verdict</text>
 
-  <text x="450" y="400" text-anchor="middle" fill="#555" font-size="14" filter="url(#sketch)">the security engine is a plug-in behind the gateway's hook,</text>
-  <text x="450" y="424" text-anchor="middle" fill="#555" font-size="14" filter="url(#sketch)">not a second gateway the traffic has to pass through separately.</text>
+  <g filter="url(#sketch)" stroke="#444" stroke-width="2" fill="none">
+    <path d="M630,137 L698,160"/>
+    <path d="M700,172 L632,320 "/>
+  </g>
+
+  <text x="775" y="360" text-anchor="middle" font-size="13" fill="#2e6b4f" filter="url(#sketch)">allow / block / redact</text>
+  <text x="775" y="378" text-anchor="middle" font-size="13" fill="#2e6b4f" filter="url(#sketch)">decided before the hop ends</text>
+
+  <text x="450" y="430" text-anchor="middle" fill="#555" font-size="14" filter="url(#sketch)">the security engine lives inside the same request hop as the gateway,</text>
+  <text x="450" y="454" text-anchor="middle" fill="#555" font-size="14" filter="url(#sketch)">not as a separate box the traffic has to be routed through on its own.</text>
 </svg>
