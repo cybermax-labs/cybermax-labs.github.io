@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "AI Gateway vs. AI Security Gateway: You Don't Need Two Boxes"
+title: "AI Gateway vs. AI Security Gateway: what is what!"
 description: >-
   Most orgs assume AI security requires a second gateway chained behind the first.
-  It doesn't, and here's the architecture that proves it.
+  It doesn't.
 author: Omprakash Ramesh
 date: 2026-12-02 09:00:00 +0530
 categories: [Strategy, AI Governance]
