@@ -8,7 +8,7 @@ author: Omprakash Ramesh
 date: 2026-12-07 09:00:00 +0530
 categories: [Technical Deep Dive, AI Infrastructure]
 tags: [mcp, function-calling, utcp, agents, protocols]
-image: /assets/img/posts/from-function-calls-to-mcp/mcp-timeline.svg
+image: /assets/img/posts/from-function-calls-to-mcp/evalution-timeline.png
 image_alt: "Timeline of function calling, MCP, connectors, and UTCP"
 ---
 

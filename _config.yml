@@ -116,7 +116,8 @@ kramdown:
     span:
       line_numbers: false
     block:
-      line_numbers: true
+      # Tables + HTML compress corrupt code blocks on custom layouts.
+      line_numbers: false
       start_line: 1
 
 collections:
