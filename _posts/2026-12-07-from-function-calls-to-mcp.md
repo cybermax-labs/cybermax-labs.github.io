@@ -12,9 +12,6 @@ image: /assets/img/posts/from-function-calls-to-mcp/mcp-timeline.svg
 image_alt: "Timeline of function calling, MCP, connectors, and UTCP"
 ---
 
-![A short history of getting AI to act](/assets/img/posts/from-function-calls-to-mcp/mcp-timeline.svg)
-_Function calling to MCP to connectors to UTCP, in under two years._
-
 I remember the first week I had real access to ChatGPT, and it was genuinely fascinating. It could write, summarize, explain, draft something better than I would have managed on my first attempt. That part never stopped being useful. But pretty quickly, the question I actually cared about shifted: could I put this to work? Not just have it write me something, but have it go get the data itself: call an API on its own, pull the real number straight from the source, reason over it, and come back with an answer I could act on. That's the question this whole post is really about: how do you get a model to go do something, not just say something.
 
 **It started with a JSON trick.** In June 2023, OpenAI shipped function calling, and the core idea is simple once you see it: you hand the model a list of functions it's allowed to use, described as JSON Schema, right there in the request. The model doesn't run anything itself. It looks at your prompt, decides a function is relevant, and replies with a JSON object naming that function and the arguments to call it with. Your own code parses that, runs the real function behind it, and feeds the result back in as the next message. **The model points, you pull the trigger.**
